@@ -1,0 +1,5 @@
+docs
+scripts
+tests
+.playwright-mcp
+.env*
